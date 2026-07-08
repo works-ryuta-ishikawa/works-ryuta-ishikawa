@@ -9,21 +9,13 @@ Markdown
 
 ---
 
-# 📊 GitHub Stats
+# 🛠️ 使用ツール & 技術
 
-
-
-![りゅうたのGitHub Stats](https://github-readme-stats.vercel.app/api?username=works-ryuta-ishikawa&show_icons=true&theme=dark)
-
-
-
-!![使用言語の統計](https://github-readme-stats.vercel.app/api/top-langs/?username=works-ryuta-ishikawa&layout=compact&theme=dark)
-
----
-
-# 🛠️ 技術スタック
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 
 デスクトップアプリから追記
